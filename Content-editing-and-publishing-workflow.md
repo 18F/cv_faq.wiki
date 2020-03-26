@@ -1,7 +1,7 @@
 Thank you for contributing content to faq.coronavirus.gov. Here's some guidance on how to edit, update, and manage content on this site.
 
 ## Introduction
-Our site is built in [Jekyll](https://jekyllrb.com/), a [static site generator](https://en.wikipedia.org/wiki/Static_web_page). The codebase is stored and managed in [GitHub](https://github.com/), and site is published with [Federalist](https://federalist.18f.gov/).
+Our site is built in [Jekyll](https://jekyllrb.com/), a [static site generator](https://en.wikipedia.org/wiki/Static_web_page). The codebase is stored and managed in [GitHub](https://github.com/), and the site is published with [Federalist](https://federalist.18f.gov/).
 
 ## Structure
 As a content manager for this site, you'll need to know where the content-related files are stored.
