@@ -145,3 +145,37 @@ The two boxes are marked as `question_box_1` and `question_box_2`.
 Changing the order of the questions in this file will change the order in each box.
 
 Indentation in `yaml` files is super important. Be sure to preserve the indentation in the file.
+
+## Using GitHub to publish content
+The site code and content is stored in GitHub. A full GitHub tutorial is beyond the scope of this documentation, but we'll cover some basics about our team's use of GitHub for this project.
+
+You can [learn the basics of using GitHub Desktop here](https://help.github.com/en/desktop/getting-started-with-github-desktop).
+
+If you don't have access to the repository in question, you'll need to request access from a repository admin or in the GitHub Slack channel.
+
+### Team changes are in the `dev` branch
+GitHub uses branches to manage contributions from multiple team members. When you start working for the day, it's good practice to pull down ("fetch") any changes to the site since you last contributed. All team members from engineering, product, design, and content are contributing to the `dev` branch, where everyone's work ends up.
+
+### Create a branch for your changes
+Once you pull changes from the remote repository in GitHub, you can create a new branch for your work. Most of the time, you'll want to create your branch from the most recent version of `dev`. You can name the branch anything you want, but try to be descriptive about what changes or contributions the branch contains.
+
+### Commit changes and push to remote repository
+Once you've made your changes or contributions, you can "push" your changes to the remote repository. This just means that the changes you've made in your branch will be available to other team members on GitHub.
+
+### Open a pull request (PR)
+For your changes to get into the pipeline for release to the website, you'll want to open a pull request. A pull request is a request to the team to merge your changes into the `dev` branch. When merged, your changes will be combined with the rest of the team's changes to the site.
+
+When you open a pull request in GitHub, it's best to include the following:
+- Describe your changes or additions, including rationale or context.
+- Add a reviewer or reviewers to take a look at your changes.
+- If the changes correspond to a GitHub issue, include `Fixes #100`, filling in the issue number so reviewers can easily link back to it.
+- Make sure CircleCI tests pass (if CircleCI tests fail, you may want to work with an engineer to find out why)
+- Once Federalist finishes building your branch (more on this below), add a preview link so reviewers can preview your changes on a working version of the website.
+- Don't merge your own pull requests! It's good practice to have someone else merge your pull request (usually one of the reviewers).
+
+After the pull request is merged into `dev`:
+- Close the corresponding GitHub issue, if fully resolved by your changes.
+- Delete your branch in GitHub (this might happen automatically, depending on your repository settings). You can always restore your branch, if needed.
+
+### Federalist
+We use [Federalist](https://federalist.18f.gov/) to build the website code and deploy the site. Federalist creates a preview for every branch pushed to the repository. You'll want to request access to Federalist in Slack, which will authenticate using your GitHub login credentials. With access to Federalist, you'll be able to track branch builds and errors, and you'll be able to access preview links.
