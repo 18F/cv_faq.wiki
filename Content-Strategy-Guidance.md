@@ -32,10 +32,10 @@ You can apply on SBA’s website, by email, or by phone at 1‐800‐659‐2955.
 | What we're doing  | Why it works |
 | ------------- | ------------- |
 | **Questions are answered directly on the site.**  | To be the government’s definitive information source, people need to be able to get the info they need without clicking elsewhere.  |
-| **Content focuses on the user, not the agency. ** | This makes it easier for people to identify the subject of the sentence and get clear, actionable guidance.  |
+| **Content focuses on the user, not the agency.** | This makes it easier for people to identify the subject of the sentence and get clear, actionable guidance.  |
 | **Headlines are written as questions.**  | This provides a consistent user experience for both searching and reading.  |
 | **Content meets [federal plain language guidelines](https://plainlanguage.gov/guidelines/).**  | This keeps us compliant with the Plain Writing Act of 2010 and 21st Century IDEA. (Note: clinical language is acceptable, but should be consistent across pages.)  |
-| **Content is consistently styled. ** | This gives us clarity on things like abbreviations, capitalization, and pronouns.   |
+| **Content is consistently styled.** | This gives us clarity on things like abbreviations, capitalization, and pronouns.   |
 | **Content follows accessibility best practices.**  | This makes the site available to everyone, including people using screen readers.   |
 
 
