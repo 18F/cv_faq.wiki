@@ -1,5 +1,23 @@
 Thank you for contributing content to faq.coronavirus.gov. Here's some guidance on how to edit, update, and manage content on this site.
 
+## Contents
+- [Introduction](#introduction)
+- [Structure](#structure)
+  - [Content files](#content-files)
+    - [Front matter](#front-matter)
+    - [Adding a new content file](#adding-a-new-content-file)
+  - [Categories](#categories)
+    - [Front matter](#front-matter-1)
+  - [Homepage “promoted” content](#homepage-promoted-content)
+    - [Top questions](#top-questions)
+    - [Promotion boxes](#promotion-boxes)
+- [GitHub and Federalist](#github-and-federalist)
+  - [Team changes are in the `dev` branch](#team-changes-are-in-the-dev-branch)
+  - [Create a branch for your changes](#create-a-branch-for-your-changes)
+  - [Commit changes and push to remote repository](#commit-changes-and-push-to-remote-repository)
+  - [Open a pull request](#open-a-pull-request-pr)
+  - [Federalist](#federalist)
+
 ## Introduction
 Our site is built in [Jekyll](https://jekyllrb.com/), a [static site generator](https://en.wikipedia.org/wiki/Static_web_page). The codebase is stored and managed in [GitHub](https://github.com/), and the site is published with [Federalist](https://federalist.18f.gov/).
 
