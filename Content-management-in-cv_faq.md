@@ -1,4 +1,4 @@
-Thank you for contributing content to faq.coronavirus.gov. Here's some guidance on how to edit, update, and manage content on this site.
+Thank you for contributing content to faq.coronavirus.gov. This is a guide to content management for the site.
 
 ## Contents
 - [Introduction](#introduction)
