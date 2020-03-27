@@ -146,7 +146,7 @@ Changing the order of the questions in this file will change the order in each b
 
 Indentation in `yaml` files is super important. Be sure to preserve the indentation in the file.
 
-## Using GitHub to publish content
+## GitHub and Federalist
 The site code and content is stored in GitHub. A full GitHub tutorial is beyond the scope of this documentation, but we'll cover some basics about our team's use of GitHub for this project.
 
 You can [learn the basics of using GitHub Desktop here](https://help.github.com/en/desktop/getting-started-with-github-desktop).
