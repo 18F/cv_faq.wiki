@@ -71,7 +71,7 @@ banner:
 ```
 Here's how the front matter in category files works:
 - `layout`: Selects the layout for categories (as a content manager, you'll probably never change this).
-- `name`: The category name that links category markdown files to content markdown files. The `name` in content markdown files for each category must match what's entered here for that category. The format should be lowercase, with multiple words separated by hyphens (computers appreciate this sort of thing.
+- `name`: The category name that links category markdown files to content markdown files. The `name` in content markdown files for each category must match what's entered here for that category. The format should be lowercase, with multiple words separated by hyphens (computers appreciate this sort of thing). Here's another example: `parents-and-children`.
 - `title`: The title of the category. This is what will show up on the webpage.
 - `owner`: A place to enter the "owner" of the content for this category, probably a government agency.
 - `homepage_order`: A number that represents the position of the category on the homepage. As of this writing, there are 16 options that can be ordered.
