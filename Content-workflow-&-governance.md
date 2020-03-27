@@ -94,7 +94,7 @@ Familiarize yourself with our content management guide. This shows you how conte
 * Consistent with our content strategy guidance?
 * Any editorial changes (i.e., spelling, grammar, plain language) were approved by agency POC?
 
-Steps for making updates:
+**Steps for making updates:**
 1. Content manager assigned to the issue make the update. 
 2. Work locally in Github Desktop to enter content. Create a new branch off of the most recent version of the `dev` branch. This is best practice as outlined in our content management guide. 
 3.  If editing content, make changes within the relevant markdown file and commit/push changes to the new branch you created.  If adding content, create a new markdown file and follow the same steps. **(Make sure the markdown file name is all lowercase)**
