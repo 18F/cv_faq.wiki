@@ -66,7 +66,7 @@ Some content files have two sources. In those cases, there will be two source an
 #### Adding a new content file
 The easiest way to add a new content file is probably to copy an existing one, rename it, and edit the front matter. Then write or paste your content below the front matter (below the second `---`). Format the content in markdown (or HTML, if required). Make sure there's an `.md` extension on the file name.
 
-Add the new file to the appropriate category directory. If it's a new category, you'll need to add a directory for the category (more on that 👇) and move the file into the category directory. You'll also need to create a markdown file for the category in the `_categories` directory.
+Add the new file to the appropriate category directory. If it's a new category, you'll need to add a directory for the category and move the file into the category directory. It's good practice to name your category directory with the same name as the category itself (more on that 👇). You'll also need to create a markdown file for the category in the `_categories` directory.
 
 ### Categories
 Content is arranged into categories. Categories are referenced in the front matter of the content files (see 👆), but they also have their own markdown files. Every category must have a markdown file. Category markdown files are located in the `_categories` directory.
