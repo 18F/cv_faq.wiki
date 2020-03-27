@@ -53,7 +53,7 @@ Characteristics of front matter:
 
 Here's how the front matter in content files works:
 - `title`: The title, formatted as a question, that appears in the accordion on the site
-- `category`: The category this content belongs to. The format must match the `name` key in the respective category markdown file. For example, the 'category' value in the example above must match the `name` value in the `keeping-home-safe.md` file located in the `_categories` directory.
+- `category`: The category this content belongs to. The format must match the `name` key in the respective category markdown file. For example, the `category` value in the example above must match the `name` value in the `keeping-home-safe.md` file located in the `_categories` directory.
 - `layout`: Selects the layout for this content (as a content manager, you'll probably never change this).
 - 'date`: The date that will appear as "Last updated" for each question.
 - `source`: The source of the content (probably a government agency).
