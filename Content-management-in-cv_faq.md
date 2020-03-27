@@ -9,7 +9,7 @@ As a content manager for this site, you'll need to know where the content-relate
 ### Content files
 Most of the content you will need to manage is stored in the `_content` directory (folder). Here are some general characteristics of the content files:
 
-- [markdown format](https://www.markdowntutorial.com/)
+- formatted in [markdown](https://www.markdowntutorial.com/)
 - stored in category subdirectories (more on that later)
 - contain [front matter](https://jekyllrb.com/docs/front-matter/)
 
