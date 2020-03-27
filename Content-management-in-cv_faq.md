@@ -169,7 +169,7 @@ The site code and content is stored in GitHub. A full GitHub tutorial is beyond 
 
 You can [learn the basics of using GitHub Desktop here](https://help.github.com/en/desktop/getting-started-with-github-desktop).
 
-If you don't have access to the repository in question, you'll need to request access from a repository admin or in the GitHub Slack channel.
+If you don't have access to the `cv_faq` repository, you'll need to request access from a repository admin or in the TTS GitHub Slack channel.
 
 ### Team changes are in the `dev` branch
 GitHub uses branches to manage contributions from multiple team members. When you start working for the day, it's good practice to pull down ("fetch") any changes to the site since you last contributed. All team members from engineering, product, design, and content are contributing to the `dev` branch, where everyone's work ends up.
