@@ -54,7 +54,7 @@ Add the new file to the appropriate category directory. If it's a new category, 
 Content is arranged into categories. Categories are referenced in the front matter of the content files (see 👆), but they also have their own markdown files. Every category must have a markdown file. Category markdown files are located in the `_categories` directory.
 
 #### Front matter
-Each category must have front matter. Here's an example:
+Each category file must have front matter. Here's an example:
 
 ```
 ---
