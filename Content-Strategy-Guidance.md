@@ -39,5 +39,27 @@ You can apply on SBA’s website, by email, or by phone at 1‐800‐659‐2955.
 | **Content follows accessibility best practices.**  | This makes the site available to everyone, including people using screen readers.   |
 
 
+## Style guide
+This style guide is based on 18F best practice. If you have questions about style that aren’t covered here, they may be covered in the [18F Content Guide](https://content-guide.18f.gov/).
+
+### Abbreviations and acronyms
+
+Avoid whenever possible. If they must be used, spell them out the first time and add the abbreviation in parentheses.
+* ✅National Business Emergency Operations Center (NBEOC)
+
+### Active voice
+
+The active voice helps the reader identify the subject of the sentence. When in doubt, cut directly to the verb and give the reader clear directions.
+* ✅Avoid close contact with people who are sick.
+
+### Capitalization
+
+Use sentence case in headlines. Don’t capitalize nouns unless they’re proper nouns. 
+* ✅How to protect yourself
+
+### Inclusive language
+
+Avoid using “citizen” if you mean “person
+* ✅How to protect yourself
 
 
