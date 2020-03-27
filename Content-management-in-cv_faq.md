@@ -64,7 +64,7 @@ Here's how the front matter in content files works:
 Some content files have two sources. In those cases, there will be two source and source url keys. They can be referenced as `source_2` and `source_url_2`, respectively.
 
 #### Adding a new content file
-The easiest way to add a new content file is probably to copy an existing one, rename it, and edit the front matter. Then write or paste your content below the front matter (below the `---`). Format the content in markdown (or HTML, if required). Make sure there's an `.md` extension on the file name.
+The easiest way to add a new content file is probably to copy an existing one, rename it, and edit the front matter. Then write or paste your content below the front matter (below the second `---`). Format the content in markdown (or HTML, if required). Make sure there's an `.md` extension on the file name.
 
 Add the new file to the appropriate category directory. If it's a new category, you'll need to add a directory for the category (more on that 👇) and move the file into the category directory. You'll also need to create a markdown file for the category in the `_categories` directory.
 
