@@ -174,6 +174,8 @@ If you don't have access to the `cv_faq` repository, you'll need to request acce
 ### Team changes are in the `dev` branch
 GitHub uses branches to manage contributions from multiple team members. When you start working for the day, it's good practice to pull down ("fetch") any changes to the site since you last contributed. All team members from engineering, product, design, and content are contributing to the `dev` branch, where everyone's work ends up.
 
+It's good practice to try keep your branches as up to date with `dev` as possible. This helps reduce [merge conflicts](https://help.github.com/en/github/collaborating-with-issues-and-pull-requests/resolving-a-merge-conflict-on-github). Merge conflicts happen when two or more people change the same part of the site and both try to merge. The older your branch gets, the more likely someone else on the team has changed something related to what you're working on.
+
 ### Create a branch for your changes
 Once you pull changes from the remote repository in GitHub, you can create a new branch for your work. Most of the time, you'll want to create your branch from the most recent version of `dev`. You can name the branch anything you want, but try to be descriptive about what changes or contributions the branch contains.
 
