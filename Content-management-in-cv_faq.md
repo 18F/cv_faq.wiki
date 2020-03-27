@@ -140,7 +140,7 @@ The two boxes are marked as `question_box_1` and `question_box_2`.
 
 - Change the heading for each box by changing `title`.
 - Change the text for each question with `question`.
-- Change the link for each question with `link`, formatted as the file name (without `.md` extension) with a leading forward slash (`/`). Link to a category for the question with `view_all_link` (corresponds to "View all >>" link) at the bottom of each each box on the homepage.
+- Change the link for each question with `link`, formatted as the file name (without `.md` extension) with a leading forward slash (`/`). Link to a category for the question with `view_all_link` (corresponds to `View all >>` link) at the bottom of each each box on the homepage.
 
 Changing the order of the questions in this file will change the order in each box.
 
