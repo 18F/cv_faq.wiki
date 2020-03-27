@@ -99,7 +99,7 @@ Here's how the front matter in category files works:
   - `content`: This is content of alert that will show up under the alert heading.
 
 ### Homepage "promoted" content
-The homepage of the site includes a prominent search bar, and below it, "Top Questions" and "promoted questions". This content is stored in the `_data` directory, in a the `homepage_promotion.yml` file. The format of this file is the same as the front matter in the files described above (yaml).
+The homepage of the site includes a prominent search bar, and below it, "Top Questions" and "promoted questions". This content is stored in the `_data` directory, in the `homepage_promotion.yml` file. The format of this file is the same as the front matter in the files described above (yaml).
 
 #### Top questions
 Here's the current state of the top questions on the homepage:
