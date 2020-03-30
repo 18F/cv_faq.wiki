@@ -51,7 +51,7 @@ This site is an interagency joint effort.
 ### Who is involved?
 
 **Partner**
-Agency Content Lead: A point of contact (POC) from CDC, HHS, and FEMA (or other agencies wanting to add or update content to the site)who is responsible for sending the latest information and content to be added to FAQ site. They can also inform of edits and removals. They approve of all content changes regarding their source content. 
+* **Agency Content Lead:** A point of contact (POC) from CDC, HHS, and FEMA (or other agencies wanting to add or update content to the site)who is responsible for sending the latest information and content to be added to FAQ site. They can also inform of edits and removals. They approve of all content changes regarding their source content. 
 
 **GSA/ TTS (with contractor support)**
 * **Content Duty Officer (rotating):** Work directly with the Agency Content Lead to accept content, make the content changes in a development environment (i.e., Github), and get approval sign-off. This includes editing and publishing content; working with engineering to ensure change updates to production 
@@ -70,9 +70,6 @@ Agency Content Lead: A point of contact (POC) from CDC, HHS, and FEMA (or other 
 **Prerequisites:**
 * **Content must be text-based and written as questions and answers.** Content can have links to other resources but no images, infographics, or video.
 * **If content is not in this format, we cannot add to the website.** 
-
-
-
 
 ### Updating source content in Github
 
@@ -99,9 +96,11 @@ Familiarize yourself with our content management guide. This shows you how conte
 2. Work locally in Github Desktop to enter content. Create a new branch off of the most recent version of the `dev` branch. This is best practice as outlined in our content management guide. 
 3.  If editing content, make changes within the relevant markdown file and commit/push changes to the new branch you created.  If adding content, create a new markdown file and follow the same steps. **(Make sure the markdown file name is all lowercase)**
 4. Create a pull request to merge the change into `dev` branch. Generate a preview link of the change (available once Federalist build is complete) and include in the pull request as a comment.
-5. Assign an on-duty content strategist and/or engineer to review and approve the pull request. Once approved, merge the pull request into the production branch `dev`.
-6. Once changes are published on the live site, update the issue on the Github project board and notify the agency POC by sending an email with preview link.
-7. Move issue to "Done" and close the issue.
+5. Assign an on-duty content strategist and/or engineer to review and approve the pull request. 
+6. Once approved, send the preview link in the approved PR to the agency content lead for review and approval.
+7. After getting agency partner approval, merge the pull request and ask an engineer to deploy the changes. 
+8. Once changes are published on the live site, update the issue on the Github project board and notify the agency POC by sending an email with preview link.
+9. Move issue to "Done" and close the issue.
 
 **NOTE:** While the site is scheduled to automatically index every 30 minutes, notify the Search team (tag Dawn McCleskey) of any major content additions or deletions so that they can index new or updated pages and remove deleted pages from the index. This ensures that search results are properly returned. 
 
