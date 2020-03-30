@@ -10,7 +10,6 @@
 ## Updating source content
 
 **Content Duty Officers make sure:**
-* Content is consistent with editorial guidance given by White House
 * Content matches source content provided by Agency Content Lead
 * Content is under the appropriate category
 * URL links work and send people to the right information
@@ -23,7 +22,7 @@
 2. Content Duty Officer(s) respond and confirm receipt of email.
 3. Content Duty Officer(s) create and assign issue on Github project board to make the update.
 4. Content Duty Officer(s) make the change in Github (project's content management system) and create a pull request to internally review the changes and ask to merge change into the website. 
-5. Content Duty Officer(s) sends a preview link of the change to Agency Content Lead for approval and copies White House Contact. 
+5. Content Duty Officer(s) sends a published link to the Agency contact.
 6. White House Contact confirms that changes are consistent with editorial guidance and Agency Content Lead confirms content appears accurately.
-7. After getting partner approval, Content Duty Officer(s) work with an engineer merge publish the change.
-8. Once changes are published on the live site, Content Duty Officer(s) update and closet the issue on Github project board.
+7. Once changes are published on the live site, Content Duty Officer(s) update and closet the issue on Github project board.
+8. If a member of the Taskforce Team flags the content for removal this is documented; removed, and reflected on the content inventory via Airtable.
