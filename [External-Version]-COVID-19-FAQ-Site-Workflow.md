@@ -3,7 +3,7 @@
 ## Receiving and handling source content for update
 
 **Prerequisites:**
-* **Content must be text-based and written as questions and answers.** Content can have links to other resources but no images, infographics, or video.
+* **Content must be text-based and written as questions and answers.** Content can have links to other resources that points to accessible images, infographics, or video; but text based is strongly preferred.
 * **If content is not in this format, we cannot add it to the website.**
 * **White House Contact provides editorial guidance** on what content should and should not appear on the homepage.
 
@@ -12,7 +12,7 @@
 **Content Duty Officers make sure:**
 * Content matches source content provided by Agency Content Lead
 * Content is under the appropriate category
-* URL links work and send people to the right information
+* URL links work and sends people to the right information
 * Links on the homepage direct to appropriate FAQ content pages
 * Any editorial changes (i.e., spelling, grammar, plain language) were approved by Agency Content Lead
 
