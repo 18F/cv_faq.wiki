@@ -25,4 +25,4 @@
 5. Content Duty Officer(s) sends a published link to the Agency contact.
 6. White House Contact confirms that changes are consistent with editorial guidance and Agency Content Lead confirms content appears accurately.
 7. Once changes are published on the live site, Content Duty Officer(s) update and closet the issue on Github project board.
-8. If a member of the Taskforce Team (Agency POC or White House) flags the content for removal this is documented; removed, and reflected on the content inventory via Airtable.
+8. If a member of the Taskforce Team (Agency Content Lead or White House) flags the content for removal this is documented; removed, and reflected on the content inventory via Airtable. The Content Duty Officer confirms removal of the content via shared covid-19-faq@gsa.gov inbox to Agency Content Lead.
