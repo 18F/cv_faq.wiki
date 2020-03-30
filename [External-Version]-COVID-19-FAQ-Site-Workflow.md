@@ -4,7 +4,7 @@
 
 **Prerequisites:**
 * **Content must be text-based and written as questions and answers.** Content can have links to other resources that points to accessible images, infographics, or video; but text based is strongly preferred.
-* **If content is not in this format, we cannot add it to the website.**
+* **If content is not in text-based format, we cannot add it to the website.**
 * **White House Contact provides editorial guidance** on what content should and should not appear on the homepage.
 
 ## Updating source content
