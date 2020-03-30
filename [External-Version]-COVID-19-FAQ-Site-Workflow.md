@@ -16,7 +16,7 @@
 * Links on the homepage direct to appropriate FAQ content pages
 * Any editorial changes (i.e., spelling, grammar, plain language) were approved by Agency Content Lead
 
-**Action steps for making updates:**
+**Action steps for making updates and removing content from the site:**
 
 1. Agency Content Lead emails content update to **covid-19-faq@gsa.gov**. 
 2. Content Duty Officer(s) respond and confirm receipt of email.
