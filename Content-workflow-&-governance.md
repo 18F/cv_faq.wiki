@@ -98,7 +98,7 @@ Familiarize yourself with our content management guide. This shows you how conte
 4. Create a pull request to merge the change into `dev` branch. Generate a preview link of the change (available once Federalist build is complete) and include in the pull request as a comment.
 5. Assign an on-duty content strategist and/or engineer to review and approve the pull request. 
 6. **If the content change you made is exactly what agency partner requested**, merge the approved pull request and ask an engineer to deploy/publish to production. 
-7. **If the content change includes editorial changes that require approval by agency content lead**, keep the approved PR open and send the preview link of the changes to the agency content lead for review and approval. Alternatively you could merge the pull request and ask an engineer to deploy/publish the change to demo (staging environment) so you can share the link with the agency content lead.
+7. **If the content change includes editorial changes that require approval by agency content lead**, keep the approved PR open and send the preview link of the changes to the agency content lead for review and approval. Alternatively you could merge the pull request and ask an engineer to deploy/publish the change to `demo` (staging environment) so you can share the link with the agency content lead.
 8. Once approved, merge the pull request and ask an engineer to deploy/publish to production. 
 8. Once changes are published, update the issue on the Github project board and notify the agency POC by sending an email with preview link.
 9. Move issue to "Done" and close the issue.
