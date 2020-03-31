@@ -10,7 +10,7 @@ See template notification messages for when:
 
 
 ## Content Received
-Send this message as soon as you notice a new email from a partner:
+### Send this message as soon as you notice a new email from a partner:
 
 Hi **[NAME]**,
  
@@ -20,7 +20,7 @@ Thank you,
 The TTS COVID-19 FAQ Team 
 
 ## Added to site (no changes)
-Send this message when you have updated the content update exactly as it was received from the partner:
+### Send this message when you have updated the content update exactly as it was received from the partner:
 
 Hi **[NAME]**,
  
@@ -31,7 +31,7 @@ The TTS COVID-19 FAQ Team
 
 
 ## Wrong format (not Q&A)
-Send this message when the content received is not a question and answer format:
+### Send this message when the content received is not a question and answer format:
 
 Hi **[NAME]**,
  
@@ -42,7 +42,7 @@ The TTS COVID-19 FAQ Team
 
 
 ## Recommended edits
-Send this message once you've entered the content into Github (but have not merged/published it) and you want to alert the partner of recommended edits so that content aligns to the site's [content strategy guidance](https://github.com/18F/cv_faq/wiki/Content-strategy-guidance).
+### Send this message once you've entered the content into Github (but have not merged/published it) and you want to alert the partner of recommended edits so that content aligns to the site's [content strategy guidance](https://github.com/18F/cv_faq/wiki/Content-strategy-guidance).
 
 Hi **[NAME]**,
  
