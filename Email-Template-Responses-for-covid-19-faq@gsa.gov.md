@@ -19,7 +19,7 @@ Thanks for sending this content update. We’ve added this to our queue and will
 Thank you,
 The TTS COVID-19 FAQ Team 
 
-## Added to site (no changes)
+## Content added to site (no changes)
 ### Send this message when you have updated the content update exactly as it was received from the partner:
 
 Hi **[NAME]**,
