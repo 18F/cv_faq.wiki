@@ -82,24 +82,25 @@ Familiarize yourself with our content management guide. This shows you how conte
 * Federalist account
 * Markdown text editor (and this [18F Markdown Helper Guide](https://markdown-helper.18f.gov/))
 
-**Use this Content Update Checklist to check your work:**
-* Content exactly matches source content?
-* Content is under the appropriate category?
-* URL links work and send people to the right information?
-* No markdown formatting errors that appear on live website? 
-* Links on the homepage direct to appropriate FAQ content pages?
-* Consistent with our content strategy guidance?
-* Any editorial changes (i.e., spelling, grammar, plain language) were approved by agency POC?
+**When making a content update, make sure:**
+* Content exactly matches source content
+* Content is under the appropriate category
+* URL links work and send people to the right information
+* No markdown formatting errors that appear on live website
+* Links on the homepage direct to appropriate FAQ content pages
+* Consistent with our content strategy guidance
+* Any editorial changes (i.e., spelling, grammar, plain language) were approved by agency POC
 
 **Steps for making updates:**
-1. Content manager assigned to the issue make the update. 
-2. Work locally in Github Desktop to enter content. Create a new branch off of the most recent version of the `dev` branch. This is best practice as outlined in our content management guide. 
+1. Content manager assigned to the issue makes the update. 
+2. **Work locally in Github Desktop to enter content.** Create a new branch off of the most recent version of the `dev` branch. This is best practice as outlined in our [content management guide](https://github.com/18F/cv_faq/wiki/Content-management-in-cv_faq). 
 3.  If editing content, make changes within the relevant markdown file and commit/push changes to the new branch you created.  If adding content, create a new markdown file and follow the same steps. **(Make sure the markdown file name is all lowercase)**
 4. Create a pull request to merge the change into `dev` branch. Generate a preview link of the change (available once Federalist build is complete) and include in the pull request as a comment.
 5. Assign an on-duty content strategist and/or engineer to review and approve the pull request. 
-6. Once approved, send the preview link in the approved PR to the agency content lead for review and approval.
-7. After getting agency partner approval, merge the pull request and ask an engineer to deploy the changes. 
-8. Once changes are published on the live site, update the issue on the Github project board and notify the agency POC by sending an email with preview link.
+6. **If the content change you made is exactly what agency partner requested**, merge the approved pull request and ask an engineer to deploy/publish to production. 
+7. **If the content change includes editorial changes that require approval by agency content lead**, keep the approved PR open and send the preview link of the changes to the agency content lead for review and approval. Alternatively you could merge the pull request and ask an engineer to deploy/publish the change to demo (staging environment) so you can share the link with the agency content lead.
+8. Once approved, merge the pull request and ask an engineer to deploy/publish to production. 
+8. Once changes are published, update the issue on the Github project board and notify the agency POC by sending an email with preview link.
 9. Move issue to "Done" and close the issue.
 
 **NOTE:** While the site is scheduled to automatically index every 30 minutes, notify the Search team (tag Dawn McCleskey) of any major content additions or deletions so that they can index new or updated pages and remove deleted pages from the index. This ensures that search results are properly returned. 
