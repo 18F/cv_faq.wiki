@@ -14,7 +14,7 @@ See template notification messages for when:
 
 Hi **[NAME]**,
  
-Thanks for sending this guidance. We’ve added this to our queue and will update you once we’ve processed.
+Thanks for sending this content update. We’ve added this to our queue and will update you once we’ve processed.
  
 Thank you,
 The TTS COVID-19 FAQ Team 
@@ -35,7 +35,9 @@ The TTS COVID-19 FAQ Team
 
 Hi **[NAME]**,
  
-Thanks for sending this guidance. Per the format shared by OAI and GSA, please send us this guidance in the FAQ format listed in our editorial guidance. Here's an example of best practice from the site.
+Thanks for sending this content update. Per the format shared by OAI and GSA, please send us this content in the FAQ format listed in our editorial guidance. Here's an example of best practice from the site.
+
+**[ATTACH FAQ CONTENT FORM]**
  
 Thank you,
 The TTS COVID-19 FAQ Team 
