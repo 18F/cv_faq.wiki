@@ -61,7 +61,7 @@ Here's how the front matter in content files works:
 - `promoted`: If set to `true`, this will move the content up the list of questions in each category. If only one markdown file is set to `true`, it will appear at the top of the list on its category page. If several files are set to true, they will sort alphabetically above those set to `false`. If none are set to `true`, the order will be alphabetical.
 - `excerpt`: A field for entering concise descriptions of the content (we don't use this at the time of this writing)
 
-Some content files have two sources. In those cases, there will be two source and source url keys. They can be referenced as `source_2` and `source_url_2`, respectively.
+Some content files have two sources. In those cases, there will be two source and source url keys. The second source can be referenced as `source_2` and it link as `source_url_2`.
 
 #### Adding a new content file
 The easiest way to add a new content file is probably to copy an existing one, rename it, and edit the front matter. Then write or paste your content below the front matter (below the second `---`). Format the content in markdown (or HTML, if required). Make sure there's an `.md` extension on the file name.
