@@ -75,7 +75,7 @@ This site is an interagency joint effort.
 
 **First thing first**
 
-Familiarize yourself with our content management guide. This shows you how content is set up and managed our Github repo.
+Familiarize yourself with our [content management guide](https://github.com/18F/cv_faq/wiki/Content-management-in-cv_faq). This shows you how content is set up and managed our Github repo.
 
 **Make sure you have access to:**
 * Project repo `cv_faq` in your local Github Desktop environment **(Working locally is the preferred method when entering content)**.
