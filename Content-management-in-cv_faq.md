@@ -92,7 +92,6 @@ layout: category
 name: rumors
 title: "Rumor control"
 owner: FEMA
-homepage_order: 12
 banner:
   display: false
   heading: "This is a place to place urgent information"
@@ -104,7 +103,6 @@ Here's how the front matter in category files works:
 - `name`: The category name that links category markdown files to content markdown files. The `name` in content markdown files for each category must match what's entered here for that category. The format should be lowercase, with multiple words separated by hyphens (computers appreciate this sort of thing). Here's another example: `parents-and-children`.
 - `title`: The title of the category. This is what will show up on the webpage.
 - `owner`: A place to enter the "owner" of the content for this category, probably a government agency.
-- `homepage_order`: A number that represents the position of the category on the homepage. As of this writing, there are 16 options that can be ordered.
 - `banner`: An alert banner that will show up on the category page, styled in yellow with an icon above the main content.
   - `display`: Set to `true` or `false`. The banner will show up on the page when set to `true`.
   - `heading`: Heading text, styled as a heading level 3 (`<h3>`)
@@ -112,6 +110,9 @@ Here's how the front matter in category files works:
 
 ### Homepage "promoted" content
 The homepage of the site includes a prominent search bar, and below it, "Top Questions" and "promoted questions". This content is stored in the `_data` directory, in the `homepage_promotion.yml` file. The format of this file is the same as the front matter in the files described above (yaml).
+
+### Homepage category order
+A separate file in the `_data` directory determines the order of categories on the homepage. In that directory, you can change the order of categories in the homepage layout by adjusting the order in `homepage_order.yml`. 
 
 #### Top questions
 Here's the current state of the top questions on the homepage:
