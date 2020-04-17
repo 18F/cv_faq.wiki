@@ -58,7 +58,7 @@ Here's how the front matter in content files works:
 - `layout`: Selects the layout for this content (as a content manager, you'll probably never change this).
 - 'date`: The date that will appear as "Last updated" for each question.
 - `sources`: Lists the government agency content "owner" and webpage
-  - `agency`: Government agency that "owns" the content (`agency` must be preceded by a hyphen (`-`)
+  - `agency`: Government agency that "owns" the content (`agency` must be preceded by a hyphen `-`)
   - `url`: Government agency webpage with the source content
 - `promoted`: If set to `true`, this will move the content up the list of questions in each category. If only one markdown file is set to `true`, it will appear at the top of the list on its category page. If several files are set to true, they will sort alphabetically above those set to `false`. If none are set to `true`, the order will be alphabetical.
 - `excerpt`: A field for entering concise descriptions of the content (we don't use this at the time of this writing)
