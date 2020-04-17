@@ -36,14 +36,15 @@ Each content file must have front matter for the site to work properly. Here's a
 
 ```
 ---
-title: What steps can my family take to reduce our risk of getting COVID-19?
 category: keeping-home-safe
-layout: post
 date: March 20, 2020
-source: CDC
-promoted: false
-source_url: https://www.cdc.gov/coronavirus/2019-ncov/faq.html#anchor_1584388242595
 excerpt: Keeping your home safe
+layout: post
+promoted: false
+sources:
+- agency: cdc
+  url: https://www.cdc.gov/coronavirus/2019-ncov/faq.html#anchor_1584388242595
+title: What steps can my family take to reduce our risk of getting COVID-19?
 ---
 ```
 Characteristics of front matter:
@@ -56,12 +57,21 @@ Here's how the front matter in content files works:
 - `category`: The category this content belongs to. The format must match the `name` key in the respective category markdown file. For example, the `category` value in the example above must match the `name` value in the `keeping-home-safe.md` file located in the `_categories` directory.
 - `layout`: Selects the layout for this content (as a content manager, you'll probably never change this).
 - 'date`: The date that will appear as "Last updated" for each question.
-- `source`: The source of the content (probably a government agency).
-- `source_url`: The webpage that contains the source content.
+- `sources`: Lists the government agency content "owner" and webpage
+  - `agency`: Government agency that "owns" the content (`agency` must be preceded by a hyphen (`-`)
+  - `url`: Government agency webpage with the source content
 - `promoted`: If set to `true`, this will move the content up the list of questions in each category. If only one markdown file is set to `true`, it will appear at the top of the list on its category page. If several files are set to true, they will sort alphabetically above those set to `false`. If none are set to `true`, the order will be alphabetical.
 - `excerpt`: A field for entering concise descriptions of the content (we don't use this at the time of this writing)
 
-Some content files have two sources. In those cases, there will be two source and source url keys. The second source can be referenced as `source_2` and it link as `source_url_2`.
+Some content files have two sources. Here's the format when there are two sources:
+
+```
+sources:
+- agency: treasury
+  url: https://home.treasury.gov/news/press-releases/sm953
+- agency: irs
+  url: https://www.irs.gov/coronavirus
+```
 
 #### Adding a new content file
 The easiest way to add a new content file is probably to copy an existing one, rename it, and edit the front matter. Then write or paste your content below the front matter (below the second `---`). Format the content in markdown (or HTML, if required). Make sure there's an `.md` extension on the file name.
