@@ -111,9 +111,6 @@ Here's how the front matter in category files works:
 ### Homepage "promoted" content
 The homepage of the site includes a prominent search bar, and below it, "Top Questions" and "promoted questions". This content is stored in the `_data` directory, in the `homepage_promotion.yml` file. The format of this file is the same as the front matter in the files described above (yaml).
 
-### Homepage category order
-A separate file in the `_data` directory determines the order of categories on the homepage. In that directory, you can change the order of categories in the homepage layout by adjusting the order in `homepage_order.yml`. 
-
 #### Top questions
 Here's the current state of the top questions on the homepage:
 ```
@@ -176,6 +173,32 @@ The two boxes are marked as `question_box_1` and `question_box_2`.
 Changing the order of the questions in this file will change the order in each box.
 
 Indentation in `yaml` files is super important. Be sure to preserve the indentation in the file.
+
+### Homepage category order
+A separate file in the `_data` directory determines the order of categories on the homepage. In that directory, you can change the order of categories in the homepage layout by adjusting the order in `homepage_order.yml`. The file looks like this:
+
+```
+categories:
+  - name: symptoms-and-testing
+  - name: spread
+  - name: travel
+  - name: keeping-home-safe
+  - name: funerals
+  - name: parents-and-children
+  - name: pregnancy
+  - name: support-for-business
+  - name: community-events
+  - name: k12-childcare
+  - name: water-transmission
+  - name: rumors
+  - name: protect-yourself
+  - name: underlying-conditions
+  - name: retirement-communities
+  - name: animals
+  - name: basics
+  - name: financial-help
+```
+Again, mind indentation in your YAML file. :)
 
 ## GitHub and Federalist
 The site code and content is stored in GitHub. A full GitHub tutorial is beyond the scope of this documentation, but we'll cover some basics about our team's use of GitHub for this project.
