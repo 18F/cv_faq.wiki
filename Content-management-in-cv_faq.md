@@ -200,6 +200,8 @@ categories:
 ```
 Again, mind indentation in your YAML file. :)
 
+Also, if you add or remove a category, you'll need to add or remove it here. For instance, if you add a category for `sports-venues`, you'll need to add it here, and place it in the order in which you want it to appear on the homepage.
+
 ## GitHub and Federalist
 The site code and content is stored in GitHub. A full GitHub tutorial is beyond the scope of this documentation, but we'll cover some basics about our team's use of GitHub for this project.
 
