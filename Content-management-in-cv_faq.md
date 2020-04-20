@@ -185,6 +185,7 @@ categories:
   - name: keeping-home-safe
   - name: funerals
   - name: parents-and-children
+  - name: medications
   - name: pregnancy
   - name: support-for-business
   - name: community-events
