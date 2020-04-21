@@ -11,6 +11,7 @@ Thank you for contributing content to faq.coronavirus.gov. This is a guide to co
   - [Homepage “promoted” content](#homepage-promoted-content)
     - [Top questions](#top-questions)
     - [Promotion boxes](#promotion-boxes)
+  - [Homepage category order](#homepage-category-order)
 - [GitHub and Federalist](#github-and-federalist)
   - [Team changes are in the `dev` branch](#team-changes-are-in-the-dev-branch)
   - [Create a branch for your changes](#create-a-branch-for-your-changes)
