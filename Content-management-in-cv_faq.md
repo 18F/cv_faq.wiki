@@ -8,6 +8,8 @@ Thank you for contributing content to faq.coronavirus.gov. This is a guide to co
     - [Adding a new content file](#adding-a-new-content-file)
   - [Categories](#categories)
     - [Front matter](#front-matter-1)
+  - [Agencies](#agencies)
+    - [Front matter](#front-matter-2)
   - [Homepage “promoted” content](#homepage-promoted-content)
     - [Top questions](#top-questions)
     - [Promotion boxes](#promotion-boxes)
