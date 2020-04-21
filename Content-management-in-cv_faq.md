@@ -114,6 +114,8 @@ Here's how the front matter in category files works:
 ### Agencies
 In order to generate pages for each government agency that contributes content to the site, we maintain a markdown file for each agency in the `_agencies` directory. These files also map to the `source` front matter for content files.
 
+If you receive content from a "new" agency, you'll need to add a markdown file for that agency. For instance, if you receive content from the Department of the Interior, you'll want to add an `interior.md` file with properly formatted front matter to the `_agencies` directory.
+
 #### Front matter
 Agency markdown files contain only front matter. It looks like this:
 
