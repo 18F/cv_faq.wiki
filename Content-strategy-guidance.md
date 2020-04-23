@@ -23,4 +23,4 @@ The following guidelines, based on 18F best practice, are a few of the simplest 
 
 ### Abbreviations and acronyms
 Avoid whenever possible. If they must be used, spell them out the first time and add the abbreviation in parentheses.
-:white_check_mark: National Business Emergency Operations Center (NBEOC)
+* :white_check_mark: National Business Emergency Operations Center (NBEOC)
