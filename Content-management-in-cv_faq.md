@@ -15,7 +15,7 @@ Thank you for contributing content to faq.coronavirus.gov. This is a guide to co
     - [Promotion boxes](#promotion-boxes)
   - [Homepage category order](#homepage-category-order)
 - [GitHub and Federalist](#github-and-federalist)
-  - [Team changes are in the `dev` branch](#team-changes-are-in-the-preview-branches)
+  - [Team changes are in the `preview` branches](#team-changes-are-in-the-preview-branches)
   - [Create a branch for your changes](#create-a-branch-for-your-changes)
   - [Commit changes and push to remote repository](#commit-changes-and-push-to-remote-repository)
   - [Open a pull request](#open-a-pull-request-pr)
