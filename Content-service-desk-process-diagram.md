@@ -1,0 +1,1 @@
+![FAQ content service desk process diagram](_assets/uploads/FAQ content service desk process.png)
