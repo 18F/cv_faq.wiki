@@ -1,1 +1,2 @@
-![FAQ content service desk process diagram](_assets/uploads/FAQ content service desk process.png)
+![FAQ content service desk process diagram](https://github.com/18F/cv_faq/blob/preview-content/_assets/uploads/FAQ%20content%20service%20desk%20process.png)
+[Full Size](https://github.com/18F/cv_faq/blob/preview-content/_assets/uploads/FAQ%20content%20service%20desk%20process.png)
