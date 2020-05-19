@@ -4,6 +4,8 @@
 
 * Review [content manangement in cv_faq](https://github.com/18F/cv_faq/wiki/Content-management-in-cv_faq) to understand where and how content is stored, managed, and updated in this repo. 
 
+* [Content Service Desk process diagram](https://github.com/18F/cv_faq/wiki/Content-service-desk-process-diagram)
+
 * To ensure we’re all using consistent voice and style, we have a [content strategy guidance](https://github.com/18F/cv_faq/wiki/Content-strategy-guidance). 
 
 
