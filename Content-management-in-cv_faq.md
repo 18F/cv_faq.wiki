@@ -15,7 +15,7 @@ Thank you for contributing content to faq.coronavirus.gov. This is a guide to co
     - [Promotion boxes](#promotion-boxes)
   - [Homepage category order](#homepage-category-order)
 - [GitHub and Federalist](#github-and-federalist)
-  - [Team changes are in the `preview` branches](#team-changes-are-in-the-preview-branches)
+  - [Team changes are in the `preview` branch](#team-changes-are-in-the-preview-branch)
   - [Create a branch for your changes](#create-a-branch-for-your-changes)
   - [Commit changes and push to remote repository](#commit-changes-and-push-to-remote-repository)
   - [Open a pull request](#open-a-pull-request-pr)
@@ -235,21 +235,21 @@ You can [learn the basics of using GitHub Desktop here](https://help.github.com/
 
 If you don't have access to the `cv_faq` repository, you'll need to request access from a repository admin or in the TTS GitHub Slack channel.
 
-### Team changes are in the `preview` branches
-GitHub uses branches to manage contributions from multiple team members. Effective 05-15-20, content changes are staged in the `preview-content` branch while code/design changes are staged in the `preview` branch. Once approved, those changes are merged into the `master` branch.
+### Team changes are in the `preview` branch
+GitHub uses branches to manage contributions from multiple team members. Effective 05-20-20, all content, code and design changes are staged in the `preview` branch. Once approved, those changes are merged into the `master` branch.
 
 When you start working for the day, it's good practice to pull down ("fetch") any changes to the site since you last contributed. All team members from engineering, product, design, and content are contributing to the `master` branch, where everyone's work ends up.
 
 It's good practice to try keep your branches as up to date with `master` as possible. This helps reduce [merge conflicts](https://help.github.com/en/github/collaborating-with-issues-and-pull-requests/resolving-a-merge-conflict-on-github). Merge conflicts happen when two or more people change the same part of the site and both try to merge. The older your branch gets, the more likely someone else on the team has changed something related to what you're working on.
 
 ### Create a branch for your changes
-Once you pull changes from the remote repository in GitHub, you can create a new branch for your work. Most of the time, you'll want to create your branch from the most recent version of `master`. You can name the branch anything you want, but we generally use the naming convention of `Agency-changes-date` e.g., `CDC-edits-adds-deletes-2020-05-15`
+Once you pull changes from the remote repository in GitHub, you can create a new branch for your work. Most of the time, you'll want to create your branch from the most recent version of `preview`. You can name the branch anything you want, but we generally use the naming convention of `Agency-changes-date` e.g., `CDC-edits-adds-deletes-2020-05-15`
 
 ### Commit changes and push to remote repository
 Once you've made your changes or contributions, you can "push" your changes to the remote repository. This just means that the changes you've made in your branch will be available to other team members on GitHub.
 
 ### Open a pull request (PR)
-For your changes to get into the pipeline for release to the website, you'll want to open a pull request. A pull request is a request to the team to merge your changes into the `preview-content` branch. When merged, your changes will be combined with the rest of the team's changes to the site.
+For your changes to get into the pipeline for release to the website, you'll want to open a pull request. A pull request is a request to the team to merge your changes into the `preview` branch. When merged, your changes will be combined with the rest of the team's changes to the site.
 
 When you open a pull request in GitHub, it's best to include the following:
 - Describe your changes or additions, including rationale or context.
