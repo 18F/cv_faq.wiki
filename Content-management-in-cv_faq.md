@@ -39,7 +39,8 @@ Each content file must have front matter for the site to work properly. Here's a
 
 ```
 ---
-category: keeping-home-safe
+categories:
+- keeping-home-safe
 date: March 20, 2020
 excerpt: Keeping your home safe
 layout: post
@@ -56,15 +57,43 @@ Characteristics of front matter:
 - formatted as key/value pairs (`key: value`)
 
 Here's how the front matter in content files works:
-- `title`: The title, formatted as a question, that appears in the accordion on the site
-- `category`: The category this content belongs to. The format must match the `name` key in the respective category markdown file. For example, the `category` value in the example above must match the `name` value in the `keeping-home-safe.md` file located in the `_categories` directory.
-- `layout`: Selects the layout for this content (as a content manager, you'll probably never change this).
-- 'date`: The date that will appear as "Last updated" for each question.
-- `sources`: Lists the government agency content "owner" and webpage
-  - `agency`: Government agency that "owns" the content (`agency` must be preceded by a hyphen `-`). This must match the corresponding agency `name` in the agency's markdown file located in `_agencies` ([more on agencies below](#agencies)).
-  - `url`: Government agency webpage with the source content
-- `promoted`: If set to `true`, this will move the content up the list of questions in each category. If only one markdown file is set to `true`, it will appear at the top of the list on its category page. If several files are set to true, they will sort alphabetically above those set to `false`. If none are set to `true`, the order will be alphabetical.
+- `categories`: The category this content belongs to. The format must match the `name` key in the respective category markdown file. For example, the `categories` value in the example above must match the `name` value in the `keeping-home-safe.md` file located in the `_categories` directory. See [Multiple categories](#multiple-categories) for more information.
+- `date`: The date that will appear as "Last updated" for each question.
 - `excerpt`: A field for entering concise descriptions of the content (we don't use this at the time of this writing)
+- `layout`: Selects the layout for this content (as a content manager, you'll probably never change this).
+- `promoted`: If set to `true`, this will move the content up the list of questions in each category. If only one markdown file is set to `true`, it will appear at the top of the list on its category page. If several files are set to true, they will sort alphabetically above those set to `false`. If none are set to `true`, the order will be alphabetical.
+- `sources`: Lists the government agency content "owner" or "owners" and webpage. See [Multiple sources](#multiple-sources) for more information..
+  - `agency`: Government agency that "owns" the content (`agency` must be preceded by a hyphen `-`). This must match the corresponding agency `name` in the agency's markdown file located in `_agencies` ([more on agencies below](#agencies)).
+  - `url`: Government agency webpage with the source content. 
+- `title`: The title, formatted as a question, that appears in the accordion on the site
+- `redirect_from`: An optional field for entering the path and URI for an outdated FAQ which should be redirected by the server to this more authoritative FAQ instead:
+  - redirect_from: `/financial-help/the-irs-does-not-have-my-direct-deposit-information/`
+  - **Note:** Any file that is being redirected to a new, more authoritative FAQ should be deleted from the code repository. See [Multiple redirects](#Multiple-redirects) for information about more involved lists of redirects.
+
+##### Multiple redirects
+
+Some content may have a number of FAQs that need to be deleted and redirected to a new, more authoritative FAQ. Here's the format when there are more than one redirect to an FAQ:
+
+```
+redirect_from:
+- /financial-help/is-the-government-delaying-tax-day/
+- /financial-help/unable-to-file-taxes-by-july-15/
+- /financial-help/already-filed-extension-but-have-not-paid-taxes/
+- /financial-help/expect-to-file-taxes-by-july-15/
+- /financial-help/how-can-i-file-the-tax-return-needed-to-receive-payment/
+```
+
+##### Multiple categories
+
+Some content may fall into multiple categories. Here's the format when there are two categories:
+
+```
+categories:
+- animals
+- protect-yourself
+```
+
+**Note:** While support for multiple categories is built into the production codebase, we are not yet assigning content to multiple categories because of a dependency on updating the business logic supporting the `Promoted` flag.
 
 ##### Multiple sources
 
