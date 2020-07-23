@@ -6,6 +6,7 @@ Thank you for contributing content to faq.coronavirus.gov. This is a guide to co
   - [Content files](#content-files)
     - [Front matter](#front-matter)
     - [Adding a new content file](#adding-a-new-content-file)
+    - [Deleting content files](#deleting-content-files)
   - [Categories](#categories)
     - [Front matter](#front-matter-1)
   - [Agencies](#agencies)
@@ -111,6 +112,12 @@ sources:
 The easiest way to add a new content file is probably to copy an existing one, rename it, and edit the front matter. Then write or paste your content below the front matter (below the second `---`). Format the content in markdown (or HTML, if required). Make sure there's an `.md` extension on the file name.
 
 Add the new file to the appropriate category directory. If it's a new category, you'll need to add a directory for the category and move the file into the category directory. It's good practice to name your category directory with the same name as the category itself (more on that 👇). You'll also need to create a markdown file for the category in the `_categories` directory.
+
+#### Deleting content files
+When FAQs are deprecated by the content partner, the files should be deleted from the repository. In some cases, the content partner may also provide a replacement FAQ that the URL for the deprecated content should be redirected to. See the [Front matter](#front-matter) `redirect_from` section of the Wiki for more information on redirecting FAQs that are being deleted. In other cases, the content partner may ask for a deprecated FAQ to simply be deleted. If inbound external traffic to the URL is sufficient, it may be prudent to redirect that URL to either the category landing page, or the FAQ home page. If there's no sensible redirect target for an FAQ being deleted, it can be allowed to 404. Regardless of whether content is being redirected or allowed to 404, when FAQs are deleted, there are a few additional steps to take to ensure a clean, user friendly experience:
+
+1. Request that the page be de-listed in [Search.gov](https://search.gov)
+1. De-list the page in Google Search Console
 
 ### Categories
 Content is arranged into categories. Categories are referenced in the front matter of the content files (see 👆), but they also have their own markdown files. Every category must have a markdown file. Category markdown files are located in the `_categories` directory.
