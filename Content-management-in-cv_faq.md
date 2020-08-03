@@ -40,8 +40,6 @@ Each content file must have front matter for the site to work properly. Here's a
 
 ```
 ---
-categories:
-- keeping-home-safe
 date: March 20, 2020
 excerpt: Keeping your home safe
 layout: post
@@ -58,7 +56,6 @@ Characteristics of front matter:
 - formatted as key/value pairs (`key: value`)
 
 Here's how the front matter in content files works:
-- `categories`: The category this content belongs to. The format must match the `name` key in the respective category markdown file. For example, the `categories` value in the example above must match the `name` value in the `keeping-home-safe.md` file located in the `_categories` directory. See [Multiple categories](#multiple-categories) for more information.
 - `date`: The date that will appear as "Last updated" for each question.
 - `excerpt`: A field for entering concise descriptions of the content (we don't use this at the time of this writing)
 - `layout`: Selects the layout for this content (as a content manager, you'll probably never change this).
@@ -83,18 +80,6 @@ redirect_from:
 - /financial-help/expect-to-file-taxes-by-july-15/
 - /financial-help/how-can-i-file-the-tax-return-needed-to-receive-payment/
 ```
-
-##### Multiple categories
-
-Some content may fall into multiple categories. Here's the format when there are two categories:
-
-```
-categories:
-- animals
-- protect-yourself
-```
-
-**Note:** While support for multiple categories is built into the production codebase, we are not yet assigning content to multiple categories because of a dependency on updating the business logic supporting the `Promoted` flag.
 
 ##### Multiple sources
 
@@ -146,6 +131,12 @@ Here's how the front matter in category files works:
   - `display`: Set to `true` or `false`. The banner will show up on the page when set to `true`.
   - `heading`: Heading text, styled as a heading level 3 (`<h3>`)
   - `content`: This is content of alert that will show up under the alert heading.
+- `questions`: The list of questions that should appear on this category page, in order. The `name` in the content markdown files for each question must match what's entered here for it to appear in this category, regardless of what content directory the file is located in. The format should be lowercase, with multiple words separated by hyphens, but without the `.md` file extension, for example:
+- who-is-at-higher-risk-for-serious-illness-from-covid-19
+
+### Multiple categories
+
+Some content may fall into multiple categories. The "primary" category will always be the content category directory the FAQ resides within. But adding the filename (no path required) to the list of questions in any category will allow that FAQ to be listed on any category page, in the order that makes the most sense. That means that a question can be "promoted" (top three) in one category but not promoted in another category.
 
 ### Agencies
 In order to generate pages for each government agency that contributes content to the site, we maintain a markdown file for each agency in the `_agencies` directory. These files also map to the `source` front matter for content files.
