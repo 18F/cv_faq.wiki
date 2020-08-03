@@ -9,6 +9,7 @@ Thank you for contributing content to faq.coronavirus.gov. This is a guide to co
     - [Deleting content files](#deleting-content-files)
   - [Categories](#categories)
     - [Front matter](#front-matter-1)
+  - [Content in multiple categories](#multiple-categories)
   - [Agencies](#agencies)
     - [Front matter](#front-matter-2)
   - [Homepage “promoted” content](#homepage-promoted-content)
