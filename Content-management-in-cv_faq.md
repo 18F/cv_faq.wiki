@@ -5,9 +5,9 @@ Thank you for contributing content to faq.coronavirus.gov. This is a guide to co
 - [Structure](#structure)
   - [Content files](#content-files)
     - [Front matter](#front-matter)
+    - [Category subfolders](#category-subfolders)
     - [Adding a new content file](#adding-a-new-content-file)
     - [Deleting content files](#deleting-content-files)
-    - [Category subfolders](#category-subfolders)
   - [Categories](#categories)
     - [Front matter](#front-matter-1)
   - [Content in multiple categories](#multiple-categories)
@@ -95,7 +95,7 @@ sources:
   url: https://www.irs.gov/coronavirus
 ```
 
-##### Category subfolders
+#### Category subfolders
 Content is arranged within the `_content` folder into category subfolders. These folders are primarily an organizational structure, and do not drive how content and categories are displayed on the site. It's important to remember that while an FAQ may appear in multiple categories, the markdown file for that FAQ should only exist in a single subfolder--the one that makes the most sense organizationally--and should not be duplicated in multiple `_content` subfolders.
 
 #### Adding a new content file
