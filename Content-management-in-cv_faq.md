@@ -94,7 +94,7 @@ sources:
   url: https://www.irs.gov/coronavirus
 ```
 
-#####Category subdirectories
+##### Category subfolders
 Content is arranged within the `_content` folder into category subfolders. These folders are primarily an organizational structure, and do not drive how content and categories are displayed on the site. It's important to remember that while an FAQ may appear in multiple categories, the markdown file for that FAQ should only exist in a single subfolder--the one that makes the most sense organizationally--and should not be duplicated in multiple `_content` subfolders.
 
 #### Adding a new content file
