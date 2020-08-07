@@ -106,7 +106,7 @@ When FAQs are deprecated by the content partner, the files should be deleted fro
 1. De-list the page in Google Search Console
 
 ### Categories
-Content is arranged into categories. Categories are referenced in the front matter of the content files (see 👆), but they also have their own markdown files. Every category must have a markdown file. Category markdown files are located in the `_categories` directory.
+Content is arranged into category folders. These folders are primarily a "best fit" organizational structure, and do not drive how content and categories are displayed on the site. Each category has their own markdown files located in the `_categories` directory which spells out what content should be displayed within the category page, and in what order.
 
 #### Front matter
 Each category file must have front matter, and category files _only_ have front matter (no content outside front matter). Here's an example:
@@ -133,7 +133,7 @@ Here's how the front matter in category files works:
   - `display`: Set to `true` or `false`. The banner will show up on the page when set to `true`.
   - `heading`: Heading text, styled as a heading level 3 (`<h3>`)
   - `content`: This is content of alert that will show up under the alert heading.
-- `questions`: The list of questions that should appear on this category page, in order. The `name` in the content markdown files for each question must match what's entered here for it to appear in this category, regardless of what content directory the file is located in. The format should be lowercase, with multiple words separated by hyphens, but without the `.md` file extension, for example:
+- `questions`: The list of questions that should appear on this category page, in order. The `file name` for the content markdown file for each question must match what's entered here for it to appear in this category, regardless of what content directory the file is located in. The format should be lowercase, with multiple words separated by hyphens, but without the `.md` file extension, for example:
 - who-is-at-higher-risk-for-serious-illness-from-covid-19
 
 ### Multiple categories
