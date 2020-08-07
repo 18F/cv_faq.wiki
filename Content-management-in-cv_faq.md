@@ -7,6 +7,7 @@ Thank you for contributing content to faq.coronavirus.gov. This is a guide to co
     - [Front matter](#front-matter)
     - [Adding a new content file](#adding-a-new-content-file)
     - [Deleting content files](#deleting-content-files)
+    - [Category subfolders](#category-subfolders)
   - [Categories](#categories)
     - [Front matter](#front-matter-1)
   - [Content in multiple categories](#multiple-categories)
