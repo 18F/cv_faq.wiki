@@ -94,6 +94,9 @@ sources:
   url: https://www.irs.gov/coronavirus
 ```
 
+#####Category subdirectories
+Content is arranged within the `_content` folder into category subfolders. These folders are primarily an organizational structure, and do not drive how content and categories are displayed on the site. It's important to remember that while an FAQ may appear in multiple categories, the markdown file for that FAQ should only exist in a single subfolder--the one that makes the most sense organizationally--and should not be duplicated in multiple `_content` subfolders.
+
 #### Adding a new content file
 The easiest way to add a new content file is probably to copy an existing one, rename it, and edit the front matter. Then write or paste your content below the front matter (below the second `---`). Format the content in markdown (or HTML, if required). Make sure there's an `.md` extension on the file name.
 
@@ -106,7 +109,7 @@ When FAQs are deprecated by the content partner, the files should be deleted fro
 1. De-list the page in Google Search Console
 
 ### Categories
-Content is arranged into category folders. These folders are primarily a "best fit" organizational structure, and do not drive how content and categories are displayed on the site. Each category has their own markdown files located in the `_categories` directory which spells out what content should be displayed within the category page, and in what order.
+Each category has its own markdown file located in the `_categories` directory which spells out what content should be displayed within the category page, and in what order.
 
 #### Front matter
 Each category file must have front matter, and category files _only_ have front matter (no content outside front matter). Here's an example:
