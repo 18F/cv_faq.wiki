@@ -6,6 +6,7 @@ Thank you for contributing content to faq.coronavirus.gov. This is a guide to co
   - [Content files](#content-files)
     - [Front matter](#front-matter)
     - [Category subfolders](#category-subfolders)
+    - [Adding a new category folder](#adding-a-new-category)
     - [Adding a new content file](#adding-a-new-content-file)
     - [Deleting content files](#deleting-content-files)
   - [Categories](#categories)
@@ -98,10 +99,11 @@ sources:
 #### Category subfolders
 Content is arranged within the `_content` folder into category subfolders. These folders are primarily an organizational structure, and do not drive how content and categories are displayed on the site. It's important to remember that while an FAQ may appear in multiple categories, the markdown file for that FAQ should only exist in a single subfolder--the one that makes the most sense organizationally--and should not be duplicated in multiple `_content` subfolders.
 
-#### Adding a new content file
-The easiest way to add a new content file is probably to copy an existing one, rename it, and edit the front matter. Then write or paste your content below the front matter (below the second `---`). Format the content in markdown (or HTML, if required). Make sure there's an `.md` extension on the file name.
+#### Adding a new category
+If the content you're adding doesn't map to any current category and you need to create a new one, you'll need to add a directory for the category. It's good practice to name your category directory with the same name as the category itself (more on that 👇). You'll also need to create a markdown file for the category in the `_categories` directory.
 
-Add the new file to the appropriate category directory. If it's a new category, you'll need to add a directory for the category and move the file into the category directory. It's good practice to name your category directory with the same name as the category itself (more on that 👇). You'll also need to create a markdown file for the category in the `_categories` directory.
+#### Adding a new content file
+The easiest way to add a new content file is to create a new file in the appropriate category directory, and copy/paste the contents of an existing FAQ into the new file, then edit the front matter and content. Format the content in markdown (or HTML, if required). Make sure there's an `.md` extension on the file name.
 
 #### Deleting content files
 When FAQs are deprecated by the content partner, the files should be deleted from the repository. In some cases, the content partner may also provide a replacement FAQ that the URL for the deprecated content should be redirected to. See the [Front matter](#front-matter) `redirect_from` section of the Wiki for more information on redirecting FAQs that are being deleted. In other cases, the content partner may ask for a deprecated FAQ to simply be deleted. If inbound external traffic to the URL is sufficient, it may be prudent to redirect that URL to either the category landing page, or the FAQ home page. If there's no sensible redirect target for an FAQ being deleted, it can be allowed to 404. Regardless of whether content is being redirected or allowed to 404, when FAQs are deleted, there are a few additional steps to take to ensure a clean, user friendly experience:
@@ -110,7 +112,7 @@ When FAQs are deprecated by the content partner, the files should be deleted fro
 1. De-list the page in Google Search Console
 
 ### Categories
-Each category has its own markdown file located in the `_categories` directory which spells out what content should be displayed within the category page, and in what order.
+Each category has its own markdown file located in the `_categories` directory which spells out what content should be displayed within the category page, and in what order the FAQs should appear.
 
 #### Front matter
 Each category file must have front matter, and category files _only_ have front matter (no content outside front matter). Here's an example:
