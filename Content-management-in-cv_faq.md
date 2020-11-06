@@ -71,6 +71,18 @@ Here's how the front matter in content files works:
   - redirect_from: `/financial-help/the-irs-does-not-have-my-direct-deposit-information/`
   - **Note:** Any file that is being redirected to a new, more authoritative FAQ should be deleted from the code repository. See [Multiple redirects](#Multiple-redirects) for information about more involved lists of redirects.
 
+##### Multiple sources
+
+Some content files have two sources. Here's the format when there are two sources:
+
+```
+sources:
+- agency: treasury
+  url: https://home.treasury.gov/news/press-releases/sm953
+- agency: irs
+  url: https://www.irs.gov/coronavirus
+```
+
 ##### Multiple redirects
 
 Some content may have a number of FAQs that need to be deleted and redirected to a new, more authoritative FAQ. Here's the format when there are more than one redirect to an FAQ:
@@ -82,18 +94,6 @@ redirect_from:
 - /financial-help/already-filed-extension-but-have-not-paid-taxes/
 - /financial-help/expect-to-file-taxes-by-july-15/
 - /financial-help/how-can-i-file-the-tax-return-needed-to-receive-payment/
-```
-
-##### Multiple sources
-
-Some content files have two sources. Here's the format when there are two sources:
-
-```
-sources:
-- agency: treasury
-  url: https://home.treasury.gov/news/press-releases/sm953
-- agency: irs
-  url: https://www.irs.gov/coronavirus
 ```
 
 #### Category subfolders
