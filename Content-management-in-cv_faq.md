@@ -39,7 +39,7 @@ Most of the content you will need to manage is stored in the `_content` director
 - contain [front matter](https://jekyllrb.com/docs/front-matter/)
 
 #### Front matter
-Each content file must have front matter for the site to work properly. Here's an example:
+Each content file must have front matter for the site to work properly. Here's a simple example:
 
 ```
 ---
@@ -62,7 +62,7 @@ Here's how the front matter in content files works:
 - `date`: The date that will appear as "Last updated" for each question.
 - `excerpt`: A field for entering concise descriptions of the content (we don't use this at the time of this writing)
 - `layout`: Selects the layout for this content (as a content manager, you'll probably never change this).
-- `promoted`: If set to `true`, this will move the content up the list of questions in each category. If only one markdown file is set to `true`, it will appear at the top of the list on its category page. If several files are set to true, they will sort alphabetically above those set to `false`. If none are set to `true`, the order will be alphabetical.
+- ~~`promoted`: If set to `true`, this will move the content up the list of questions in each category. If only one markdown file is set to `true`, it will appear at the top of the list on its category page. If several files are set to true, they will sort alphabetically above those set to `false`. If none are set to `true`, the order will be alphabetical.~~ **Deprecated. See Category Pages**
 - `sources`: Lists the government agency content "owner" or "owners" and webpage. See [Multiple sources](#multiple-sources) for more information..
   - `agency`: Government agency that "owns" the content (`agency` must be preceded by a hyphen `-`). This must match the corresponding agency `name` in the agency's markdown file located in `_agencies` ([more on agencies below](#agencies)).
   - `url`: Government agency webpage with the source content. 
