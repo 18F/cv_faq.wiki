@@ -5,6 +5,8 @@ Thank you for contributing content to faq.coronavirus.gov. This is a guide to co
 - [Structure](#structure)
   - [Content files](#content-files)
     - [Front matter](#front-matter)
+      - [Multiple sources](#multiple-sources)
+      - [Multiple redirects](#multiple-redirects)
     - [Category subfolders](#category-subfolders)
     - [Adding a new category folder](#adding-a-new-category)
     - [Adding a new content file](#adding-a-new-content-file)
