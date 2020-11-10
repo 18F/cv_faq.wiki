@@ -7,8 +7,7 @@ Thank you for contributing content to faq.coronavirus.gov. This is a guide to co
     - [Front matter](#front-matter)
       - [Multiple sources](#multiple-sources)
       - [Multiple redirects](#multiple-redirects)
-    - [Category subfolders](#category-subfolders)
-    - [Adding a new category folder](#adding-a-new-category)
+    - [Category subfolders - deprecated](#category-subfolders)
     - [Adding a new content file](#adding-a-new-content-file)
     - [Deleting content files](#deleting-content-files)
   - [Categories](#categories)
@@ -100,9 +99,6 @@ redirect_from:
 
 #### Category ~~sub~~folders
 Content is **no longer** arranged within the `_content` folder into category subfolders. These folders were primarily an organizational structure, and did not drive how content and categories were displayed on the site. In order to more coherently manage content--especially content living within multiple categories--the FAQ content was flattened into the `_content` directory (no subfolders) effective 11-09-2020. It's important to remember that older redirects will reference subfolders and those redirects should be maintained.
-
-#### Adding a new category
-If the content you're adding doesn't map to any current category and you need to create a new one, you'll also need to create a markdown file for the category in the `_categories` directory.
 
 #### Adding a new content file
 The easiest way to add a new content file is to create a new file in the `_content` directory, and copy/paste the contents of an existing FAQ into the new file, then edit the front matter and content. Format the content in markdown (or HTML, if required). Make sure there's an `.md` extension on the file name.
