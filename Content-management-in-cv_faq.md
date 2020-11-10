@@ -37,7 +37,7 @@ As a content manager for this site, you'll need to know where the content-relate
 Most of the content you will need to manage is stored in the `_content` directory (folder). Here are some general characteristics of the content files:
 
 - formatted in [markdown](https://www.markdowntutorial.com/)
-- stored in category subdirectories (more on that later)
+- ~~stored in category subdirectorie~~ (more on that later)
 - contain [front matter](https://jekyllrb.com/docs/front-matter/)
 
 #### Front matter
@@ -98,14 +98,14 @@ redirect_from:
 - /financial-help/how-can-i-file-the-tax-return-needed-to-receive-payment/
 ```
 
-#### Category subfolders
-Content is arranged within the `_content` folder into category subfolders. These folders are primarily an organizational structure, and do not drive how content and categories are displayed on the site. It's important to remember that while an FAQ may appear in multiple categories, the markdown file for that FAQ should only exist in a single subfolder--the one that makes the most sense organizationally--and should not be duplicated in multiple `_content` subfolders.
+#### Category ~~sub~~folders
+Content is **no longer** arranged within the `_content` folder into category subfolders. These folders were primarily an organizational structure, and did not drive how content and categories were displayed on the site. In order to more coherently manage content--especially content living within multiple categories--the FAQ content was flattened into the `_content` directory (no subfolders) effective 11-09-2020. It's important to remember that older redirects will reference subfolders and those redirects should be maintained.
 
 #### Adding a new category
-If the content you're adding doesn't map to any current category and you need to create a new one, you'll need to add a directory for the category. It's good practice to name your category directory with the same name as the category itself (more on that 👇). You'll also need to create a markdown file for the category in the `_categories` directory.
+If the content you're adding doesn't map to any current category and you need to create a new one, you'll also need to create a markdown file for the category in the `_categories` directory.
 
 #### Adding a new content file
-The easiest way to add a new content file is to create a new file in the appropriate category directory, and copy/paste the contents of an existing FAQ into the new file, then edit the front matter and content. Format the content in markdown (or HTML, if required). Make sure there's an `.md` extension on the file name.
+The easiest way to add a new content file is to create a new file in the `_content` directory, and copy/paste the contents of an existing FAQ into the new file, then edit the front matter and content. Format the content in markdown (or HTML, if required). Make sure there's an `.md` extension on the file name.
 
 #### Deleting content files
 When FAQs are deprecated by the content partner, the files should be deleted from the repository. In some cases, the content partner may also provide a replacement FAQ that the URL for the deprecated content should be redirected to. See the [Front matter](#front-matter) `redirect_from` section of the Wiki for more information on redirecting FAQs that are being deleted. In other cases, the content partner may ask for a deprecated FAQ to simply be deleted. If inbound external traffic to the URL is sufficient, it may be prudent to redirect that URL to either the category landing page, or the FAQ home page. If there's no sensible redirect target for an FAQ being deleted, it can be allowed to 404. Regardless of whether content is being redirected or allowed to 404, when FAQs are deleted, there are a few additional steps to take to ensure a clean, user friendly experience:
@@ -146,7 +146,7 @@ Here's how the front matter in category files works:
 
 ### Multiple categories
 
-Some content may fall into multiple categories. The "primary" category will always be the content category directory the FAQ resides within. But adding the filename (no path required) to the list of questions in any category will allow that FAQ to be listed on any category page, in the order that makes the most sense. That means that a question can be "promoted" (top three) in one category but not promoted in another category.
+Some content may fall into multiple categories. Adding the filename to the list of questions in any category will allow that FAQ to be listed on any category page, in the order that makes the most sense. That means that a question can be "promoted" (top three) in one category but not promoted in another category.
 
 ### Agencies
 In order to generate pages for each government agency that contributes content to the site, we maintain a markdown file for each agency in the `_agencies` directory. These files also map to the `source` front matter for content files.
